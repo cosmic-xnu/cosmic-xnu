@@ -7,4 +7,4 @@
 - 📚 Always learning something new     
 - 🔧 Currently working on cool stuff     
 
-![GitHub Stats Card](https://ghstats.dev/api/card?username=cosmic-xnu&theme=nightowl)
+[![GitHubCard](https://githubcard.com/cosmic-xnu.svg)](https://githubcard.com/cosmic-xnu/card?utm_source=github&utm_medium=readme)
